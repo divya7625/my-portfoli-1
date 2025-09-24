@@ -1,0 +1,223 @@
+<!doctype html>
+
+<html lang="en">
+<head>
+  
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Divya Bommanaboina — Portfolio</title>
+  <meta name="description" content="Divya Bommanaboina — 3rd-year B.Tech CSE student. Web developer & software engineering intern candidate." />
+  <style>
+    :root{
+      --bg:#f7fafc; --card:#ffffff; --accent:#5b21b6; --muted:#6b7280; --glass: rgba(255,255,255,0.6);
+      --maxw:1100px;
+      --radius:18px;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:linear-gradient(180deg,#eef2ff 0%,var(--bg) 100%);color:#111827;line-height:1.5}
+    .container{max-width:var(--maxw);margin:32px auto;padding:20px}
+    header{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:28px;border-radius:18px;background:linear-gradient(90deg,var(--accent),#7c3aed);color:#fff}
+    .brand h1{margin:0;font-size:28px}
+    .brand p{margin:4px 0 0;font-size:14px;opacity:.95}
+    nav a{color:rgba(255,255,255,0.95);text-decoration:none;margin-left:12px;font-weight:600}.hero{display:grid;grid-template-columns:1fr 320px;gap:28px;margin-top:28px}
+.card{background:var(--card);border-radius:14px;padding:20px;box-shadow:0 6px 18px rgba(12,12,15,0.06)}
+.intro h2{margin:0 0 12px;font-size:22px}
+.intro p{margin:0;color:var(--muted)}
+.bullets{margin-top:14px;display:flex;flex-direction:column;gap:10px}
+.bullet{display:flex;gap:10px;align-items:center}
+.dot{width:10px;height:10px;border-radius:50%}
+.dot.accent{background:var(--accent)}
+.actions{margin-top:18px;display:flex;gap:10px}
+.btn{padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:600;border:1px solid rgba(0,0,0,0.06)}
+.btn.primary{background:var(--accent);color:#fff;border:none}
+
+.quick{width:100%;}
+.quick p{margin:6px 0;color:var(--muted);font-size:14px}
+.quick a{color:var(--accent);text-decoration:none}
+
+section{margin-top:22px}
+h3{margin:0 0 10px;font-size:18px}
+.projects{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.project{padding:14px;border-radius:12px;background:linear-gradient(180deg,#fff,#fbfbff);border:1px solid rgba(99,102,241,0.06)}
+.project small{color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.chip{padding:6px 8px;border-radius:999px;border:1px solid #e6e9ff;font-size:13px}
+
+.skills{display:flex;flex-wrap:wrap;gap:10px}
+.skill{padding:10px 12px;border-radius:10px;background:linear-gradient(180deg,#fff,#fcfcff);border:1px solid rgba(0,0,0,0.05)}
+
+.education-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.edu{padding:12px;border-radius:10px;background:var(--card);border:1px solid rgba(0,0,0,0.04)}
+
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+form{display:flex;flex-direction:column;gap:10px}
+input,textarea{padding:10px;border-radius:8px;border:1px solid #e5e7eb;font-size:14px}
+button{padding:10px;border-radius:10px;border:none;background:var(--accent);color:#fff;font-weight:700}
+
+footer{margin-top:34px;text-align:center;color:var(--muted);font-size:13px}
+
+/* Responsive */
+@media (max-width:900px){
+  .hero{grid-template-columns:1fr}
+  .projects{grid-template-columns:1fr}
+  .education-grid{grid-template-columns:1fr}
+  .contact-grid{grid-template-columns:1fr}
+  header{flex-direction:column;align-items:flex-start}
+  nav a{margin-left:0;margin-right:12px}
+}
+
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <h1>Divya Bommanaboina</h1>
+        <p>3rd-year B.Tech — Computer Science & Engineering</p>
+      </div>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header><div class="hero">
+  <div class="card intro">
+    <h2>Hi — I'm Divya.</h2>
+    <p>I build clean, responsive websites and practise backend basics with Python and SQL. I'm looking for internships in software development and enjoy solving problems & improving user experience.</p>
+
+    <div class="bullets">
+      <div class="bullet"><span class="dot accent"></span><div><strong>Open to internships</strong><div style="font-size:13px;color:var(--muted)">Developer / Software engineering roles</div></div></div>
+      <div class="bullet"><span class="dot" style="background:#10b981"></span><div>Comfortable with Python, HTML, CSS, Bootstrap, SQL</div></div>
+    </div>
+
+    <div class="actions">
+      <a class="btn primary" href="#contact">Contact Me</a>
+      <a class="btn" href="#projects">See Projects</a>
+    </div>
+  </div>
+
+  <aside class="card quick">
+    <h4 style="margin:0 0 8px">Quick Info</h4>
+    <p><strong>College:</strong> Kodada Institute of Technology and Science for Women</p>
+    <p><strong>Degree:</strong> B.Tech CSE (2023–2027)</p>
+    <p><strong>Email:</strong> <a href="mailto:divyarakesh7625@gmail.com">divyarakesh7625@gmail.com</a></p>
+    <p><strong>Phone:</strong> <a href="tel:+919505522694">+91 95055 22694</a></p>
+  </aside>
+</div>
+
+<section id="about" class="card">
+  <h3>About me</h3>
+  <p style="margin-top:8px;color:var(--muted)">I build projects to learn — from responsive frontends (HTML/CSS/Bootstrap) to data-backed tasks with Python and SQL. I enjoy practical problem solving and writing clean, maintainable code. Certifications: Python (IBM), Web Development (META), SQL (IBM).</p>
+</section>
+
+<section id="projects">
+  <h3>Selected projects</h3>
+  <div class="projects" style="margin-top:12px">
+    <div class="project">
+      <h4 style="margin:0">Netflix Login Page (Clone)</h4>
+      <small>HTML, CSS, JavaScript</small>
+      <p style="margin-top:8px;color:var(--muted)">Responsive clone of Netflix login UI with form validation and mobile-first layout.</p>
+      <div class="chips"><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span></div>
+      <div style="margin-top:10px"><a href="#" style="text-decoration:none;font-weight:600">View Code</a> · <a href="#" style="text-decoration:none;font-weight:600">Live Demo</a></div>
+    </div>
+
+    <div class="project">
+      <h4 style="margin:0">Personal Portfolio (This page)</h4>
+      <small>HTML, CSS</small>
+      <p style="margin-top:8px;color:var(--muted)">Single-page, mobile-friendly portfolio to showcase projects, skills, and contact details.</p>
+      <div class="chips"><span class="chip">Responsive</span><span class="chip">Accessible</span></div>
+    </div>
+
+    <div class="project">
+      <h4 style="margin:0">SQL Practice Solutions</h4>
+      <small>MySQL / SQLite</small>
+      <p style="margin-top:8px;color:var(--muted)">Solutions and notes for common LeetCode-style SQL problems.</p>
+      <div class="chips"><span class="chip">SQL</span><span class="chip">Data Modeling</span></div>
+    </div>
+
+    <div class="project">
+      <h4 style="margin:0">Mini Frontend Components</h4>
+      <small>Bootstrap, HTML, CSS</small>
+      <p style="margin-top:8px;color:var(--muted)">Small landing pages and UI components built to practise responsive design.</p>
+      <div class="chips"><span class="chip">Bootstrap</span><span class="chip">CSS</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="skills" class="card">
+  <h3>Skills & tools</h3>
+  <div class="skills" style="margin-top:10px">
+    <div class="skill">Python</div>
+    <div class="skill">SQL</div>
+    <div class="skill">HTML</div>
+    <div class="skill">CSS</div>
+    <div class="skill">Bootstrap</div>
+    <div class="skill">JavaScript (vanilla)</div>
+    <div class="skill">VS Code</div>
+  </div>
+
+  <h4 style="margin-top:14px">Certifications</h4>
+  <ul style="margin-top:6px;color:var(--muted)">
+    <li>Python Programming — IBM</li>
+    <li>Introduction to Web Development — META</li>
+    <li>SQL — IBM</li>
+  </ul>
+</section>
+
+<section id="education">
+  <h3>Education</h3>
+  <div class="education-grid" style="margin-top:12px">
+    <div class="edu"><strong>B.Tech — CSE</strong><div style="font-size:13px;color:var(--muted)">Kodada Institute of Technology and Science for Women (2023–2027) — COPA: 8.0/10.0</div></div>
+    <div class="edu"><strong>Intermediate — MPC</strong><div style="font-size:13px;color:var(--muted)">TS Model College Lakkaram, Choutuppal (2021–2023) — COPA: 9.0/10.0</div></div>
+    <div class="edu"><strong>SSC — BSE</strong><div style="font-size:13px;color:var(--muted)">ZPHS Dirsencherla (2020–2021) — CGPA: 10.0/10.0</div></div>
+  </div>
+</section>
+
+<section id="contact" class="card">
+  <h3>Contact</h3>
+  <p style="margin-top:8px;color:var(--muted)">I'm open to internships and collaboration. You can email or call me. Alternatively use the form — it will open your mail client as a fallback.</p>
+
+  <div class="contact-grid" style="margin-top:12px">
+    <div class="card">
+      <p style="margin:6px 0"><strong>Email</strong></p>
+      <p style="margin:6px 0"><a href="mailto:divyarakesh7625@gmail.com">divyarakesh7625@gmail.com</a></p>
+    </div>
+    <div class="card">
+      <p style="margin:6px 0"><strong>Phone</strong></p>
+      <p style="margin:6px 0"><a href="tel:+919505522694">+91 95055 22694</a></p>
+    </div>
+  </div>
+
+  <form onsubmit="return handleSubmit(event)" style="margin-top:14px">
+    <input id="name" placeholder="Your name" required />
+    <input id="email" type="email" placeholder="Your email" required />
+    <textarea id="message" rows="5" placeholder="Message" required></textarea>
+    <button type="submit">Send message</button>
+  </form>
+</section>
+
+<footer>
+  © " + new Date().getFullYear() + " Divya Bommanaboina — Built with HTML + CSS
+</footer>
+
+  </div>  <script>
+    function handleSubmit(e){
+      e.preventDefault();
+      const name=document.getElementById('name').value.trim();
+      const email=document.getElementById('email').value.trim();
+      const message=document.getElementById('message').value.trim();
+      if(!name||!email||!message) return alert('Please fill all fields');
+      // Fallback: open user's email client with prefilled content
+      const subject = encodeURIComponent('Portfolio contact from ' + name);
+      const body = encodeURIComponent('Name: '+name+"
+Email: "+email+"
+
+Message:
+"+message);
+      window.location.href = 'mailto:divyarakesh7625@gmail.com?subject='+subject+'&body='+body;
+      return false;
+    }
+  </script></body>
+</html>
